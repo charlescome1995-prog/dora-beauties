@@ -1,0 +1,18 @@
+/* TODO: 从 original-index.js 提取 CSS 内容（如果内联在 Worker 中） */
+/* 或者从线上 /assets/css/main.css 下载 */
+
+/* 基础变量（从原始代码推断） */
+:root {
+  --ink: #2a2520;
+  --ink-soft: #6b6358;
+  --rule: #e5dfd3;
+  --bg: #f4f0e8;
+  --bg-warm: #faf7f1;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
